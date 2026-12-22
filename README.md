@@ -17,11 +17,11 @@ It helps Linux users understand essential terminal commands through descriptions
 ## Installation
 
 ### Requirements
+
 - GCC
 - Linux operating system
 
 ### Build from source
-
 ```bash
 git clone https://github.com/prakharshankarjoshi/termihelp.git
 cd termihelp
@@ -29,7 +29,6 @@ gcc -Wall -Wextra -std=c11 main.c -o termihelp
 ```
 
 ### Run
-
 ```bash
 ./termihelp
 ./termihelp ls
@@ -42,7 +41,7 @@ Initial development and testing: Garuda Linux.
 
 Other Linux distributions are intended targets and will need testing.
 
-## Project Status
+## Project status
 
 Early development — version 0.1.0.
 
@@ -52,4 +51,4 @@ Contributions, bug reports and suggestions are welcome!
 
 ## License
 
-MIT License. See the [LICENSE](LICENSE) file.
+MIT License. See the LICENSE file.
